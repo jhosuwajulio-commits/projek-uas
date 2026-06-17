@@ -1,0 +1,226 @@
+/* ============================================
+   FILE: css/style.css
+   Tema Merah Tua Nyala
+   ============================================ */
+
+/* --- GOOGLE FONTS --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* --- RESET & BASE --- */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#1a0000;
+    color:#ffe5e5;
+    line-height:1.6;
+}
+
+/* --- NAVIGASI --- */
+nav{
+    background:#5c0000;
+    padding:15px 30px;
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    align-items:center;
+    border-bottom:3px solid #ff1a1a;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:8px 16px;
+    border-radius:8px;
+    transition:all 0.3s ease;
+    font-weight:600;
+}
+
+nav a:hover{
+    background:#ff1a1a;
+    color:white;
+    transform:translateY(-2px);
+}
+
+
+
+/* --- KONTEN --- */
+.skill-card{
+    padding:20px;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.skill-card img{
+    width:50%;
+}
+
+/* --- JUDUL --- */
+h1{
+    font-size:2.5rem;
+    color:#ff4d4d;
+    margin-bottom:20px;
+    border-bottom:3px solid #ff1a1a;
+    padding-bottom:10px;
+    text-align:center;
+}
+h2{
+    font-size: 40px;
+    
+}
+
+.des{
+    font-size: 20px;
+     text-align:justify;
+        width:500px;
+        overflow-wrap:break-word;
+}
+
+.bungkus{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* --- HERO SECTION --- */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#3b0000,#990000);
+    border-radius:16px;
+    margin-bottom:30px;
+    border:2px solid #ff1a1a;
+    
+}
+
+.hero img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:4px solid #ff3333;
+    object-fit:cover;
+}
+
+/* --- PROGRESS BAR --- */
+.progress-bar{
+    background:#330000;
+    border-radius:10px;
+    overflow:hidden;
+    height:25px;
+}
+
+.progress-bar div{
+    background:linear-gradient(90deg,#ff0000,#ff4d4d);
+    height:100%;
+    color:white;
+    text-align:center;
+    font-size:0.8rem;
+    line-height:25px;
+    border-radius:10px;
+}
+
+/* --- FORM --- */
+form{
+    max-width:500px;
+    margin:auto;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:600;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    border:2px solid #660000;
+    border-radius:8px;
+    background:#2b0000;
+    color:white;
+    font-family:'Poppins', sans-serif;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#ff1a1a;
+    outline:none;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 30px;
+    background:#cc0000;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:1rem;
+    cursor:pointer;
+    transition:all 0.3s;
+}
+
+button:hover{
+    background:#ff1a1a;
+    transform:scale(1.05);
+}
+
+/* --- TABLE --- */
+table{
+    width:100%;
+    border-collapse:collapse;
+    
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #660000;
+}
+
+td:first-child{
+    font-weight:600;
+    color:#ff4d4d;
+}
+
+main{
+    padding:20px;
+    padding-bottom:754px;
+}
+/* --- FOOTER --- */
+footer{
+ 
+    width:100%;
+    background:#4d0000;
+    color:white;
+    text-align:center;
+    padding:15px;
+    border-top:2px solid #ff1a1a;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:8px;
+    }
+
+    h1{
+        font-size:1.8rem;
+    }
+
+    .hero{
+        padding:30px 15px;
+    }
+
+    
+}
